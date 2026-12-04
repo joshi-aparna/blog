@@ -45,6 +45,8 @@ When a request comes in:
 
 This gives applications some resilience without requiring them to know how individual providers behave.
 
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/5c0c9cc4-bfe7-4c7b-af39-96ac18c0489e" />
+
 ## 2. Keeping provider configuration outside applications
 
 I wanted consuming applications to have minimal knowledge of the underlying providers.
